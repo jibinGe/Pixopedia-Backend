@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+SQLAlchemy>=1.4
+asyncpg
+psycopg2-binary
+alembic
+pydantic
+pydantic-settings
+python-dotenv
+razorpay
+mangum
+greenlet
+python-multipart
