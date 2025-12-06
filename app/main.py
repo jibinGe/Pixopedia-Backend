@@ -6,7 +6,14 @@ from app.db.session import engine, Base
 import asyncio
 from mangum import Mangum
 
-app = FastAPI(title=settings.APP_TITLE, version=settings.APP_VERSION)
+app = FastAPI(
+    title=settings.APP_TITLE,
+    version=settings.APP_VERSION,
+    # docs_url=None,          
+    # redoc_url=None,         
+    # openapi_url=None        
+)
+
 
 app.include_router(payments.router)
 

@@ -1,12 +1,18 @@
 from pydantic import BaseModel, Field
-from typing import Optional, Any
+from typing import Optional, Any, Dict
 from uuid import UUID
 
 class CreateOrderRequest(BaseModel):
     amount_in_rupees: float
     currency: Optional[str] = "INR"
     receipt: Optional[str] = None
-    extra_metadata: Optional[dict] = None
+    metadata: Optional[Dict] = None
+    purpose: Optional[str] = "one_time"  # subscription | event
+    plan_id: Optional[UUID] = None
+    company_id: Optional[UUID] = None
+    subscription_id: Optional[UUID] = None
+    idempotency_key: Optional[str] = None
+
 
 class CreateOrderResponse(BaseModel):
     order_id: str

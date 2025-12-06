@@ -154,12 +154,8 @@ fi
 
 # Optional: Clean up zip file only (keep package directory)
 echo ""
-read -p "Do you want to delete the ZIP file? (package/ will be kept) (y/n) " -n 1 -r
-echo
-if [[ $REPLY =~ ^[Yy]$ ]]; then
-    rm -f pixopedia-fastapi.zip
-    echo "ZIP file deleted!"
-fi
+rm -f pixopedia-fastapi.zip
+echo "ZIP file deleted!"
 
 echo ""
 echo "Usage:"

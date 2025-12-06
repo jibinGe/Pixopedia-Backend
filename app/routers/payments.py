@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException, status, Request, Header
-from app.schemas import CreateOrderRequest, CreateOrderResponse, VerifyPaymentRequest, PaymentOrderOut
+from schemas.schemas import CreateOrderRequest, CreateOrderResponse, VerifyPaymentRequest, PaymentOrderOut
 from app.db.session import get_db
 from sqlalchemy.ext.asyncio import AsyncSession
-from app import crud
+from crud import crud
 from app.core.config import settings
 import razorpay
 import hmac, hashlib

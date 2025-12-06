@@ -14,7 +14,7 @@ try:
     from app.core.config import settings
     from app.db.base import Base
     # import your models so Base.metadata is populated
-    import app.models
+    import models.models
 except Exception as e:
     raise RuntimeError("Failed to import app settings/metadata: " + str(e))
 
